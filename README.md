@@ -5,7 +5,9 @@
 This project uses Machine Learning to identify fraudulent credit card transactions and distinguish them from legitimate transactions.
 
 The system is built using the Random Forest classification algorithm and a Flask web application.
+## Application Screenshot
 
+![Credit Card Fraud Detection App](screenshots/fraud_detection.png)
 ## Objectives
 - Detect fraudulent credit card transactions.
 - Classify transactions as legitimate or fraudulent.
